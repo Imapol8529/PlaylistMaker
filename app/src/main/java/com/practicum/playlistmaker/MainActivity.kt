@@ -23,7 +23,7 @@ class MainActivity : AppCompatActivity() {
 
         val search = findViewById<Button>(R.id.search)
         search.setOnClickListener {
-            val searchIntent = Intent(this, LibraryActivity::class.java)
+            val searchIntent = Intent(this, SearchActivity::class.java)
             startActivity(searchIntent)
         }
 

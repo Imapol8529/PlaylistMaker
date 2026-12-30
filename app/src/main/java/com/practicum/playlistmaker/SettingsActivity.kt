@@ -6,7 +6,6 @@ import android.widget.Button
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
-import androidx.core.view.WindowCompat.enableEdgeToEdge
 import androidx.core.view.WindowInsetsCompat
 
 class SettingsActivity : AppCompatActivity() {
@@ -19,7 +18,7 @@ class SettingsActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
-        val mainMenuButton = findViewById<Button>(R.id.mainMenuButton)
+        val mainMenuButton = findViewById<Button>(R.id.main_Menu_Button)
 
         mainMenuButton.setOnClickListener {
             val mainMenuIntent = Intent(this, MainActivity::class.java)

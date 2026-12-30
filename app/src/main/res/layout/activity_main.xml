@@ -12,12 +12,11 @@
     <TextView
         android:layout_width="match_parent"
         android:layout_height="56dp"
-        android:layout_gravity="start"
         android:gravity="center_vertical"
         android:paddingStart="16dp"
         android:paddingEnd="16dp"
         android:text="@string/MenuTitle"
-        android:textColor="#ffffff"
+        android:textColor="@color/YP_White"
         android:textSize="22sp"
         android:textStyle="bold" />
 
@@ -25,7 +24,10 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="vertical"
-        android:padding="16dp">
+        android:paddingStart="16dp"
+        android:paddingTop="24dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="28dp">
 
         <Button
             android:id="@+id/search"

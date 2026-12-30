@@ -14,7 +14,7 @@
         android:padding="4dp">
 
         <Button
-            android:id="@+id/mainMenuButton"
+            android:id="@+id/main_Menu_Button"
             android:layout_width="56dp"
             android:layout_height="match_parent"
             android:background="@color/YP_Background"
@@ -39,19 +39,14 @@
         android:orientation="horizontal">
 
         <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_gravity="center_vertical"
-            android:paddingStart="11dp"
-            android:paddingEnd="11dp"
-            android:text="@string/Dark_Theme"
-            android:textColor="@color/YP_Black"
-            android:textSize="16sp" />
+            style="@style/SettingsScreenText"
+            android:text="@string/Dark_Theme" />
 
         <Switch
             android:layout_width="wrap_content"
             android:layout_height="match_parent"
-            android:layout_gravity="end" />
+            android:layout_gravity="end"
+            tools:ignore="UseSwitchCompatOrMaterialXml" />
     </FrameLayout>
 
     <FrameLayout
@@ -59,21 +54,12 @@
         android:layout_height="61dp">
 
         <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_gravity="center_vertical"
-            android:paddingStart="11dp"
-            android:paddingEnd="11dp"
-            android:text="@string/Share"
-            android:textColor="@color/YP_Black"
-            android:textSize="16sp" />
+            style="@style/SettingsScreenText"
+            android:text="@string/Share" />
 
         <ImageView
             android:id="@+id/shareImage"
-            android:layout_width="wrap_content"
-            android:layout_height="match_parent"
-            android:layout_gravity="end"
-            android:padding="11dp"
+            style="@style/SettingsScreenImageView"
             app:srcCompat="@drawable/share_vector" />
 
     </FrameLayout>
@@ -84,20 +70,12 @@
         android:orientation="horizontal">
 
         <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_gravity="center_vertical"
-            android:padding="11dp"
-            android:text="@string/Contact_support"
-            android:textColor="@color/YP_Black"
-            android:textSize="16sp" />
+            style="@style/SettingsScreenText"
+            android:text="@string/Contact_support" />
 
         <ImageView
             android:id="@+id/contactSupportImage"
-            android:layout_width="wrap_content"
-            android:layout_height="match_parent"
-            android:layout_gravity="end"
-            android:padding="11dp"
+            style="@style/SettingsScreenImageView"
             app:srcCompat="@drawable/support_vector" />
     </FrameLayout>
 
@@ -107,20 +85,12 @@
         android:orientation="horizontal">
 
         <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_gravity="center_vertical"
-            android:padding="11dp"
-            android:text="@string/User_Agreement"
-            android:textColor="@color/YP_Black"
-            android:textSize="16sp" />
+            style="@style/SettingsScreenText"
+            android:text="@string/User_Agreement" />
 
         <ImageView
             android:id="@+id/userAgreementImage"
-            android:layout_width="wrap_content"
-            android:layout_height="match_parent"
-            android:layout_gravity="end"
-            android:padding="11dp"
+            style="@style/SettingsScreenImageView"
             app:srcCompat="@drawable/arrow_forward_vector" />
     </FrameLayout>
 

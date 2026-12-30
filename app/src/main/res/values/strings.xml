@@ -8,4 +8,6 @@
     <string name="Share">Поделиться приложением</string>
     <string name="Contact_support">Написать в поддержку</string>
     <string name="User_Agreement">Пользовательское соглашение</string>
+    <string name="activity_library">Activity Library</string>
+    <string name="activity_search">Activity Search</string>
 </resources>
