@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="YP_Black">#FF000000</color>
+    <color name="YP_White">#FFFFFFFF</color>
+    <color name="YP_Text_Gray">#ADAEB3</color>
+    <color name="YP_Light_Gray">#E4E6E9</color>
+    <color name="YP_Red">#F36A6B</color>
+    <color name="YP_Blue">#3771E5</color>
+    <color name="YP_Blue_Light">#9EBAF1</color>
+    <color name="YP_Background">#00ADAEB3</color>
 </resources>
